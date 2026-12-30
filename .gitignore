@@ -1,0 +1,9 @@
+build/
+dist/
+__pycache__/
+test/build/
+test/*_faces.txt
+test/x.txt
+test/patrol.txt
+test/b1.txt
+test/b2.txt

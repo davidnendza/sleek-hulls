@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "settings": [
+    {"id": "enabled", "section": "drag", "key": "enabled", "type": "bool", "default": true, "restart": true,
+     "description": "Use the true hull shape for water drag.\nOff: the game's own rough faces."},
+    {"id": "detail", "section": "drag", "key": "detail", "type": "int", "min": 2, "max": 4, "default": 4, "restart": true,
+     "description": "How fine the hull is measured: 4 or 2 steps per block.\n2 loads quicker and is a little rougher. Very large ships use 2 by themselves."},
+    {"id": "climb", "section": "drag", "key": "climb", "type": "int", "min": 0, "max": 40, "default": 3, "restart": true,
+     "description": "How many blocks water may climb above a face to reach it. Default 3.\nKeeps the inside of a hull with an open hatch out of the drag."},
+    {"id": "log", "section": "drag", "key": "log", "type": "bool", "default": true, "restart": true,
+     "description": "Write a line per loaded vehicle body to true_hull_drag.log."}
+  ]
+}
