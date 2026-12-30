@@ -4,7 +4,7 @@ Water drag from the real shape of your hull. A boat with a shaped bow stops drag
 
 An SWML mod (Stormworks Mod Loader) for Stormworks.
 
-![The same patrol boat twice, seen from below the bow. Left, what the game computes: the hull is a field of open square steps, many of them dark red. Right, with the mod: smooth slopes, mostly pale.](docs/img/drag_before_after.png)
+![The same boat twice, seen from below the bow. Left, what the game computes: the hull is a field of open square steps, many of them dark red. Right, with the mod: smooth slopes, mostly pale.](docs/img/drag_before_after.png)
 
 The same boat, coloured by how hard the water pushes back on each face. Left is what the game computes, right is with
 this mod. Drawn outside the game from the boat's vehicle file.
@@ -13,7 +13,7 @@ this mod. Drawn outside the game from the boat's vehicle file.
 
 Read this before you install it on a world with boats you have already tuned.
 
-- **Boats with shaped hulls get faster.** My test patrol boat went from 14.9 to 20.4 knots on the same engines and throttle.
+- **Boats with shaped hulls get faster.** A test boat went from 14.9 to 20.4 knots on the same engines and throttle.
   The finer the bow and the more long wedges and pyramids in the hull, the bigger the gain. A hull of plain blocks and
   1x1 wedges changes little or not at all.
 - **Fast boats lift out of the water sooner.** The game's own lift grows with speed. A boat that only lifted at full
